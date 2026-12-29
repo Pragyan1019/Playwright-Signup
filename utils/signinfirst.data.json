@@ -42,7 +42,7 @@
       },
       "expected": {
         "result": "failure",
-        "locator": "errorfirstname"
+        "errors": [{ "locator": "errorfirstname" }]
       }
     },
     {
